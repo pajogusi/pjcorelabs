@@ -1,5 +1,9 @@
 const translations = {
   pt: {
+    navTracker: "GPS Tracker",
+    trackerAvailable: "Disponível · Apenas Reino Unido",
+    trackerDescription: "Registo automático de milhas em Android para condutores e profissionais de cuidados no Reino Unido. Viagens pessoais e profissionais, recolhas, entregas e relatórios CSV.",
+    trackerDownload: "Descarregar e ver preços",
     subscriptionOptions: "Opções de subscrição", subscriptionMonthly: "Mensal", subscriptionSixMonths: "6 meses", subscriptionYearly: "Anual",
     weekTitle: "Vista semanal", weekPrev: "Semana anterior", weekToday: "Esta semana", weekNext: "Semana seguinte", weekEmpty: "Sem marcações", weekAdd: "+ Marcação",
     productBrand: "PJCHAIR",
@@ -310,6 +314,10 @@ const translations = {
   },
 
   en: {
+    navTracker: "GPS Tracker",
+    trackerAvailable: "Available · UK only",
+    trackerDescription: "Android mileage tracking for UK drivers and care workers. Personal and work journeys, pick-ups, drop-offs and CSV reports.",
+    trackerDownload: "Download and prices",
     subscriptionOptions: "Subscription options", subscriptionMonthly: "Monthly", subscriptionSixMonths: "6 months", subscriptionYearly: "Annual",
     weekTitle: "Weekly view", weekPrev: "Previous week", weekToday: "This week", weekNext: "Next week", weekEmpty: "No bookings", weekAdd: "+ Booking",
     productBrand: "PJCHAIR",

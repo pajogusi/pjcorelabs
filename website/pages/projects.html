@@ -20,7 +20,7 @@
     <nav class="site-nav">
       <a href="../index.html" data-i18n="navHome">Home</a>
       <a href="projects.html" data-i18n="navProjects">Projects</a>
-      <a href="software.html" data-i18n="navSoftware">Software</a>
+      <a href="software.html" data-i18n="navSoftware">Software</a><a href="/tracker/" data-i18n="navTracker">GPS Tracker</a>
       <a href="../index.html#roadmap" data-i18n="navRoadmap">Roadmap</a>
       <a href="../index.html#about" data-i18n="navAbout">About</a>
       <a href="../index.html#contact" data-i18n="navContact">Contact</a>
@@ -49,6 +49,13 @@
         <h2 data-i18n="ppPortfolioTitle">Main projects</h2>
 
         <div class="project-grid">
+          <article class="project-card">
+            <p class="project-status" data-i18n="trackerAvailable">Available · UK only</p>
+            <h3>Pajó GPS Tracker</h3>
+            <p data-i18n="trackerDescription">Android mileage tracking for UK drivers and care workers. Personal and work journeys, pick-ups, drop-offs and CSV reports.</p>
+            <a class="button primary" href="/tracker/" data-i18n="trackerDownload">Download and prices</a>
+          </article>
+
           <article class="project-card">
             <p class="project-status" data-i18n="statusDevelopment">In development</p>
             <h3>Restaurant Manager</h3>
@@ -92,7 +99,7 @@
     <p>© <span id="year"></span> PJCore Labs. <span data-i18n="footerText">All rights reserved.</span></p>
   </footer>
 
-  <script src="../js/language.js?v=20261001-1"></script>
+  <script src="../js/language.js?v=20261226-gps-tracker"></script>
   <script>
     document.getElementById("year").textContent = new Date().getFullYear();
   </script>
